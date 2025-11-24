@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Política de Privacidad de SecureLock - GorlenLabs</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 16px;
+            line-height: 1.6;
+        }
+
+        h1,
+        h2 {
+            color: #6B4EFF;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Política de Privacidad</h1>
+    <p>SecureLock, desarrollada por <strong>GorlenLabs</strong>, es una aplicación que protege tus aplicaciones mediante
+        huella dactilar, PIN y otras medidas de seguridad. Esta política describe cómo manejamos la información dentro
+        del dispositivo.</p>
+    <h2>Datos que recopilamos</h2>
+    <ul>
+        <li><strong>Preferencias de la app</strong>: almacenadas en <code>SharedPreferences</code> para determinar la
+            primera ejecución y la configuración elegida.</li>
+        <li><strong>PIN</strong>: guardado como hash + salt en <code>EncryptedSharedPreferences</code> para
+            autenticación local.</li>
+        <li><strong>Estado biométrico</strong>: si está habilitado o no, también en preferencias cifradas.</li>
+        <li><strong>Historial de accesos</strong> (opcional): registra intentos de acceso cuando está activado.</li>
+        <li><strong>Captura de intruso</strong> (opcional): foto tomada con la cámara al fallar la autenticación.</li>
+    </ul>
+    <h2>No recopilamos</h2>
+    <p>No se recogen datos personales, de ubicación, contactos ni se envían datos a servidores externos.</p>
+    <h2>Permisos solicitados</h2>
+    <ul>
+        <li><code>USE_BIOMETRIC</code>: para usar la huella dactilar.</li>
+        <li><code>CAMERA</code> (solo si activas captura de intruso): para tomar fotos.</li>
+        <li><code>PACKAGE_USAGE_STATS</code>: para monitorizar aplicaciones protegidas.</li>
+        <li><code>SYSTEM_ALERT_WINDOW</code>: para mostrar la pantalla de bloqueo sobre otras apps.</li>
+        <li><code>FOREGROUND_SERVICE</code>: para mantener el servicio de monitoreo activo.</li>
+        <li><code>POST_NOTIFICATIONS</code>: para notificaciones de eventos críticos.</li>
+    </ul>
+    <h2>Seguridad</h2>
+    <p>El PIN y su sal están cifrados. Los datos de preferencias sensibles están excluidos del backup automático
+        mediante <code>backup_rules.xml</code>, garantizando que al reinstalar la app el proceso de onboarding se
+        muestra nuevamente.</p>
+    <h2>Derechos del usuario</h2>
+    <ul>
+        <li><strong>Acceso y borrado</strong>: desinstala la app o usa la opción “Restablecer datos” en Configuración.
+        </li>
+        <li><strong>Desactivación de funciones</strong>: cada funcionalidad (huella, PIN, captura, historial) puede
+            desactivarse desde la pantalla de Configuración.</li>
+    </ul>
+    <h2>Contacto</h2>
+    <p>Para consultas, contacte con <strong>GorlenLabs</strong>:</p>
+    <ul>
+        <li>Email: <a href="mailto:jorgeyelectricidad@gmail.com">jorgeyelectricidad@gmail.com</a></li>
+        <li>Dirección: Pol. Bualdegi 15 nave 15, 20159 Gipuzkoa, España</li>
+    </ul>
+</body>
+
+</html>
